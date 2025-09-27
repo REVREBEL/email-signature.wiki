@@ -44,7 +44,7 @@ Key additions unique to this fork (high-level; details live in **Fork Diffs**):
 - **Docs & Community**: CONTRIBUTING/CODE_OF_CONDUCT, PR/issue templates.
 - **CI**: bots for `need reproduction` auto-comments, stale issue cleanup.
 
-See: **[Fork Diff Index](Fork-Difference-Overview-Index)** for page-by-page breakdowns.
+See: **[Added-Feature-Index](Added-Feature-Index)** for page-by-page breakdowns.
 
 ---
 
