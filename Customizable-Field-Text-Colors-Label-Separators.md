@@ -2,7 +2,7 @@
 
 <img align="right"
 src="https://img.shields.io/badge/Sep%2019%2C%202025-163666?style=for-the-badge" />
-# Customizable Field Text Colors and Label Separators
+# Customizable Field Text Colors + Label Separators
 
 <br>
 
