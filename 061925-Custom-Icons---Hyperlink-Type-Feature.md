@@ -1,10 +1,21 @@
+<br>
+
+<img align="right"
+src="https://img.shields.io/badge/Sep%2019%2C%202025-163666?style=for-the-badge" />
 # Custom Icons + Hyperlink Type Feature
+ 
+<br>
 
+## Overview  
 
-## Added ability for user to add custom icons.
+### Custom Icons
+Added ability for user to add custom icons. 
 Added new type "Hyperlink" that allows the signature to display a label with an embedded hyperlink.
 
-Add customizable hyperlink fields and social icons to the signature builder, introduce a new template, and refactor form and component handling for cleaner state management
+### Hyperlink Type
+Added customizable hyperlink fields and social icons to the signature builder, introduce a new template, and refactor form and component handling for cleaner state management
+
+<br>
 
 ## New Features:
 - Add 'hyperlink' field type with configurable title, underline option, and label-based hyperlink display in signatures
