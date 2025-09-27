@@ -1,4 +1,12 @@
+<br>
+
+<img align="right"
+src="https://img.shields.io/badge/Sep%2019%2C%202025-163666?style=for-the-badge" />
 # Customizable Field Text Colors and Label Separators
+
+<br>
+
+## Overview
 Add support for customizable field text colors and label separators with corresponding UI controls and template updates
 
 <br>
