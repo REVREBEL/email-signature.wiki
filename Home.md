@@ -22,7 +22,8 @@
 - [Getting Started](#getting-started)
 - [Keeping Up with Upstream](#keeping-up-with-upstream)
 
-  > [[Custom-Icons---Hyperlink-Type-Feature|Read the diff]]
+  > Custom-Icons + Hyperlink-Type-Feature [Read the diff](Custom-Icons---Hyperlink-Type-Feature)
+
 
 - [Fork Diff Index](#fork-diff-index)
 - [Developer Guide](#developer-guide)
