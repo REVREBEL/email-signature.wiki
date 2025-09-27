@@ -8,4 +8,4 @@
 <br>
 
 > Sep 19, 2025<br>
-> Customizable Field Text Colors and Label Separators &nbsp;[See Details](Customizable-Field-Text-Colors-and-Label-Separators)
+> Customizable Field Text Colors and Label Separators &nbsp;[See Details](Customizable-Field-Text-Colors-Label-Separators)
