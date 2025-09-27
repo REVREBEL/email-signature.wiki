@@ -1,4 +1,4 @@
-# REVREBEL Email Signature — Fork Details 
+# REVREBEL Email Signature
 (Outlining differences from upstream)
 
 > This project is a **fork** of the upstream repository.  
