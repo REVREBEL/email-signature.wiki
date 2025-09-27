@@ -21,7 +21,7 @@
 - [What’s in this Fork?](#whats-in-this-fork)
 - [Getting Started](#getting-started)
 - [Keeping Up with Upstream](#keeping-up-with-upstream)
-- [Fork Diff Index](#fork-diff-index)
+- [Fork Diff Index](#Fork-Difference-Overview-Index)
 - [Developer Guide](#developer-guide)
 - [Conventions](#conventions)
 - [CI / Automation](#ci--automation)
@@ -44,7 +44,7 @@ Key additions unique to this fork (high-level; details live in **Fork Diffs**):
 - **Docs & Community**: CONTRIBUTING/CODE_OF_CONDUCT, PR/issue templates.
 - **CI**: bots for `need reproduction` auto-comments, stale issue cleanup.
 
-See: **[Fork Diff Index](#fork-diff-index)** for page-by-page breakdowns.
+See: **[Fork Diff Index](#Fork-Difference-Overview-Index)** for page-by-page breakdowns.
 
 ---
 
