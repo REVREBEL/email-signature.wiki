@@ -10,7 +10,7 @@
 ## At a Glance
 
 - **Upstream repo:** (https://github.com/REVREBEL/email-signature)
-- **Fork repo:** <ADD LINK>  
+- **Fork repo:** (https://github.com/antonreshetov/mysigmail)
 - **Status:** Actively maintained; upstream changes synced periodically  
 - **License:** Inherits upstream license (confirm in `LICENSE`)  
 
