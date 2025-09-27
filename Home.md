@@ -12,7 +12,7 @@
 - **Upstream repo:** (https://github.com/REVREBEL/email-signature)
 - **Fork repo:** (https://github.com/antonreshetov/mysigmail)
 - **Status:** Actively maintained; upstream changes synced periodically  
-- **License:** Inherits upstream license (confirm in `LICENSE`)  
+- **License:** This project is licensed under the [AGPL-3.0](https://github.com/antonreshetov/mysigmail/blob/master/LICENSE) for non-commercial use.
 
 ---
 
