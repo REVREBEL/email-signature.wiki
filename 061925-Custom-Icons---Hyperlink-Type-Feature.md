@@ -32,9 +32,8 @@ Added customizable hyperlink fields and social icons to the signature builder, i
 ## Build:
 - Update tsconfig.json to target ESNext with proper module resolution and include patterns
 - Add a base tailwind.config.js file
-
-
-
+ 
+<br>
 
 # Reviewer's Guide
 
