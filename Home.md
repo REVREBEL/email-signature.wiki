@@ -9,7 +9,7 @@
 
 ## At a Glance
 
-- **Upstream repo:** <ADD LINK>  
+- **Upstream repo:** (https://github.com/REVREBEL/email-signature)
 - **Fork repo:** <ADD LINK>  
 - **Status:** Actively maintained; upstream changes synced periodically  
 - **License:** Inherits upstream license (confirm in `LICENSE`)  
