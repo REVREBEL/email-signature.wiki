@@ -21,7 +21,7 @@
 - [What’s in this Fork?](#whats-in-this-fork)
 - [Getting Started](#getting-started)
 - [Keeping Up with Upstream](#keeping-up-with-upstream)
-- [Fork Diff Index](Fork-Difference-Overview-Index)
+- [Added Feature Index](Added-Feature-Index)
 - [Developer Guide](#developer-guide)
 - [Conventions](#conventions)
 - [CI / Automation](#ci--automation)
