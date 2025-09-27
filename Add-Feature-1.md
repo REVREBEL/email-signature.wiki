@@ -8,6 +8,8 @@ src="https://img.shields.io/badge/Sep%2019%2C%202025-163666?style=for-the-badge"
 
 ## Overview  
 
+<br>
+
 ### Custom Icons
 Added ability for user to add custom icons. 
 Added new type "Hyperlink" that allows the signature to display a label with an embedded hyperlink.
