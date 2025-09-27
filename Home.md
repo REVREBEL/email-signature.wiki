@@ -21,6 +21,9 @@
 - [What’s in this Fork?](#whats-in-this-fork)
 - [Getting Started](#getting-started)
 - [Keeping Up with Upstream](#keeping-up-with-upstream)
+
+  > [[Custom-Icons---Hyperlink-Type-Feature|Read the diff]]
+
 - [Fork Diff Index](#fork-diff-index)
 - [Developer Guide](#developer-guide)
 - [Conventions](#conventions)
